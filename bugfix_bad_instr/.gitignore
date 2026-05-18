@@ -1,0 +1,27 @@
+# Transient artefacts produced by the step-by-step verification scripts.
+# Not source-controlled.
+
+# Per-step logs (01_preflight.log, 02_triton_install.log, ...).
+*.log
+
+# Phase-2 binary inspection outputs (from 06_static_inspection.sh).
+phase2_L1_libtriton.txt
+phase2_L2_plugin.txt
+
+# Phase-3 evidence (from 07_run_repro.sh through 10_summarize.sh).
+phase3_crash.log
+phase3_maps_pre.txt
+phase3_maps_llvm.txt
+phase3_summary.txt
+phase3_gdb.txt
+phase3_worker.pid
+phase3_launcher.pid
+
+# Core dumps from the crash repro.
+core
+core.*
+*.core
+
+# Python bytecode caches (test_qwen.py compile artefacts).
+__pycache__/
+*.pyc

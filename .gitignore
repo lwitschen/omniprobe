@@ -14,3 +14,6 @@ tests/triton/test_output/
 tests/rocblas_filter/test_rocblas_scal
 tests/rocblas_filter/test_rocblas_gemm
 tests/hipblaslt/test_hipblaslt_transform
+# In-container Triton+LLVM build dir leaking through the docker bind mount
+# (created by bugfix_bad_instr/02_triton_install.sh).
+triton/
